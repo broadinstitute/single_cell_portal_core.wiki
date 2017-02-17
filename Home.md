@@ -17,7 +17,18 @@ The container names are single_cell (portal) and mongodb (database).
 Cron jobs:
 ===
 
-There are crons jobs for the root user in the VM and cron jobs
+There are crons jobs for the root user in the VM and cron jobs in the docker container. The crons in for the root user can be accessed in a standard way
+
+```
+sudo -i
+crontab -l
+```
+
+The ones in the docker container can be accessed only after logging into the docker container.
+
+```
+docker exec -it single_cell bash
+```
 
 Restarting the VM:
 ===
