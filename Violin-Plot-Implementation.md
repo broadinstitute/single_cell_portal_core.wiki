@@ -97,7 +97,9 @@ Multiple violin plots are plotted on the same axis, so a x_offset is calculated 
 
 ## Site Logic
 
-The site logic implemented involved switching between violin and box plots. Since the violin plot takes the same data, just formatted slightly differently, as the box plot, this was easy to implement. The parameters for rendering gene expression now include a plot type (and kernel and bandwidth type if loading a violin) parameter. The expression_annotation_plots_plotly view combines with logic in the site controller to match the plot being displayed to the plot_type parameter, with violin being the default.
+The site logic implemented involved switching between violin and box plots. Since the violin plot takes the same data, just formatted slightly differently, as the box plot, this was easy to implement. The parameters for rendering gene expression now include a plot type (and kernel and bandwidth type if loading a violin) parameter. 
+
+The expression_annotation_plots_plotly view combines with logic in the site controller to match the plot being displayed to the plot_type parameter, with violin being the default.
 
 If the type is box, the logic plots the data and layout arrays for box plots, otherwise, for violins, the logic plots the data array for violins.
 
