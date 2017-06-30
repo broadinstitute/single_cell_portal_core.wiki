@@ -3,7 +3,7 @@
 Explanation for violin plot code.
 
 ## Intro
-Violin plots rely on a fairly complex number of functions to determine their structure. A violin plot is a more detailed, yet actually less accurate, version of a box plot or histogram. 
+A violin plot is a more detailed, yet actually less accurate, version of a box plot or histogram. 
 
 Violin Plots rely on a "Kernel Density Estimation" to determine the relative likelihood of finding points at a location within a set of data, which in this case is one dimensional.
 
