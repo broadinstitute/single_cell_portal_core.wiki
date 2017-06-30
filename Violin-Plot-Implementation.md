@@ -61,7 +61,9 @@ Javascript and Ruby lack very advanced math functions that are needed for kernel
 
 **isOutlier**- for plotting reasons outliers need to be calculated (and removed from the array of jitter points). The definition of an outlier is from [http://www.itl.nist.gov/div898/handbook/prc/section1/prc16.htm](http://www.itl.nist.gov/div898/handbook/prc/section1/prc16.htm)
 
-**Matrix Operations**- Dot multiplication and matrix addition/subtraction needed to be implemented in order to calculate sheather-jones bandwidth. Methods are sourced from [https://github.com/Neojume/pythonABC](https://github.com/Neojume/pythonABC), [https://github.com/errcw/gaussian/blob/master/lib/gaussian.js](https://github.com/errcw/gaussian/blob/master/lib/gaussian.js) and [https://stackoverflow.com/a/27205341](https://stackoverflow.com/a/27205341).
+**Matrix Operations**- Dot multiplication and matrix addition/subtraction needed to be implemented in order to calculate sheather-jones bandwidth. Methods are sourced from [https://github.com/Neojume/pythonABC](https://github.com/Neojume/pythonABC) and [https://stackoverflow.com/a/27205341](https://stackoverflow.com/a/27205341).
+
+**Probability Density Function** This is used both to calculte a gaussian kernel and SJ-STE, from [https://github.com/errcw/gaussian/blob/master/lib/gaussian.js](https://github.com/errcw/gaussian/blob/master/lib/gaussian.js).
 
 **Custom Quartile**- Sheather Jones bandwidth calculation requires the use of a specific quartile method using linear interpolation. This was implemented based off of code from [https://docs.scipy.org/doc/numpy-dev/reference/generated/numpy.percentile.html](https://docs.scipy.org/doc/numpy-dev/reference/generated/numpy.percentile.html).
 
