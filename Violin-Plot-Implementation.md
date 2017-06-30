@@ -45,7 +45,7 @@ The only two kernels implemented currentely are _gaussian_ and _epanechnikov_ wi
 
 ### Bandwidth Calculations
 
-The bandwidth is the window the scrubs the kernel density or _h_ in the the kernel density function. The larger the bandwidth, the smoother the estimate. This can cause over smoothing or roughness, depending on too high or too low of a bandwidth.
+The bandwidth is the window that scrubs the kernel density, or _h_ in the the kernel density function. The larger the bandwidth, the smoother the estimate. This can cause over smoothing or roughness, depending on too high or too low of a bandwidth.
 
 Bandwidth is estimated using different methods. The two implemented are _nrd0_ and _SJ-STE_, with _nrd0_ being the default, as it is in ggplot2, the plotting library used by Seurat.
 
