@@ -9,7 +9,7 @@ Violin Plots rely on a "Kernel Density Estimation" to determine the relative lik
 
 Violin Plots represent the kernel density, quantiles, point locations and median of an array of 1 dimensional data.
 
-Because violin plots are not a default of plotly, and because ruby and javascript are not usually used for math, a number of custom functions needed to be implemented.
+Because violin plots are not a default of plotly.js, and because ruby and javascript are not usually used for math, a number of custom functions needed to be implemented.
 
 ## Math Functions
 
