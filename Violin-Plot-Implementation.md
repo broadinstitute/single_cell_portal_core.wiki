@@ -63,7 +63,7 @@ Javascript and Ruby lack very advanced math functions that are needed for kernel
 
 **Matrix Operations**- Dot multiplication and matrix addition/subtraction needed to be implemented in order to calculate sheather-jones bandwidth. Methods are sourced from [https://github.com/Neojume/pythonABC](https://github.com/Neojume/pythonABC) and [https://stackoverflow.com/a/27205341](https://stackoverflow.com/a/27205341).
 
-**Probability Density Function** This is used both to calculte a gaussian kernel and SJ-STE, from [https://github.com/errcw/gaussian/blob/master/lib/gaussian.js](https://github.com/errcw/gaussian/blob/master/lib/gaussian.js).
+**Probability Density Function**- This is used both to calculte a gaussian kernel and SJ-STE, from [https://github.com/errcw/gaussian/blob/master/lib/gaussian.js](https://github.com/errcw/gaussian/blob/master/lib/gaussian.js).
 
 **Custom Quartile**- Sheather Jones bandwidth calculation requires the use of a specific quartile method using linear interpolation. This was implemented based off of code from [https://docs.scipy.org/doc/numpy-dev/reference/generated/numpy.percentile.html](https://docs.scipy.org/doc/numpy-dev/reference/generated/numpy.percentile.html).
 
@@ -71,7 +71,7 @@ Javascript and Ruby lack very advanced math functions that are needed for kernel
 
 Creating the violin plots in plotly require a large amount of data formatting. 
 
-The function that creates the plotly data is __createTracesAndLayout__. This function takes a formatted array and creates the array of plotly data for violin plots. Each violin plot is a combination of 9 plotly plots.
+The function that creates the plotly data is _createTracesAndLayout_. This function takes a formatted array and creates the array of plotly data for violin plots. Each violin plot is a combination of 9 plotly plots.
 
 **Plot 1-** The right side of the violin plot and its fill. 
 
