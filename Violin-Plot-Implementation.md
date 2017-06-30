@@ -72,13 +72,21 @@ Creating the violin plots in plotly require a large amount of data formatting.
 The function that creates the plotly data is __createTracesAndLayout__. This function takes a formatted array and creates the array of plotly data for violin plots. Each violin plot is a combination of 9 plotly plots.
 
 **Plot 1-** The right side of the violin plot and its fill. 
+
 **Plot 2-** The left side (mirror of right side) of the violin plot and its fill.
+
 **Plot 3-** The jittered points of the data being plotted. X values are random and have no meaning.
+
 **Plot 4-** The center line of the violin.
+
 **Plot 5-** The line that represents the quartile range.
-**Plot 6-** The median white square
-**Plot 7-** Outlier Points
-**Plot 8-** The bottom capping line of the violin
+
+**Plot 6-** The median white square.
+
+**Plot 7-** Outlier Points.
+
+**Plot 8-** The bottom capping line of the violin.
+
 **Plot 9-** The top capping line of the violin.
 
 All 9 plots are slaved to the second plot so they all appear in the legend as one item and can be hid and shown as one plot. 
