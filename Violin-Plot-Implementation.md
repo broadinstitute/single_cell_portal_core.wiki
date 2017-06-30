@@ -99,4 +99,4 @@ The site logic implemented involved switching between violin and box plots. Sinc
 
 If the type is box, the logic plots the data and layout arrays for box plots, otherwise, for violins, the logic plots the data array for violins.
 
-Caching is also implemented
+Caching is also implemented.
