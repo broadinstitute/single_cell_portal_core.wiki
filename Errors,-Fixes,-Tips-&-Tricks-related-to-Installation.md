@@ -1,3 +1,5 @@
 ## A dedicated spot to collect issues and the associated solutions developers come across when installing, building, and/or developing this repo.
 
 
+### Related to M1 development
+- Encountering issues running Docker with an error like: `WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested`, try building the docker image with the --platform option: i.e. docker build -t imagename --platform linux/x86_64 .
