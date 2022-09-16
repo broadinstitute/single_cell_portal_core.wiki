@@ -9,7 +9,7 @@ A dedicated spot to collect issues and the associated solutions developers come 
 
 ### Persistent Vite error blocking page load
 
-#### Problem
+**Problem**
 * Pages in local SCP do not load completely, and
 * Browser DevToools console persistently reports problems not solved by simply restarting Vite or Rails, and
 * Rails stdout reports an error like:
@@ -21,5 +21,5 @@ Error during failsafe response: undefined method `[]' for #<ActionDispatch::Publ
         response[1]["X-Cascade"] == "pass" ? pass_response(status) : response
 ```
 
-#### Solution
-`rm -rf node_modules` then `yarn install`
+**Solution**
+* `rm -rf node_modules` then `yarn install`
